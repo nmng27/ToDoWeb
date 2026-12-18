@@ -16,11 +16,13 @@
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
     "@fontsource/roboto": "^5.3.1",
+    "@hookform/resolvers": "^7.0.22",
     "@mui/icons-material": "^9.6.0",
     "@mui/material": "^9.6.0",
     "@mui/styled-engine-sc": "^9.6.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
+    "react-hook-form": "^7.93.0",
     "react-is": "^19.3.1",
     "styled-components": "^6.7.0",
     "zod": "^4.6.7"
