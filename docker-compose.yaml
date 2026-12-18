@@ -1,0 +1,9 @@
+services:
+  frontend:
+    container_name: compras
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:80"
+    restart: unless-stopped
