@@ -8,4 +8,9 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react()],
+  test: {
+    environment: 'jsdom',
+    setupFiles: ['./src/setupTests.js'],
+    css: true,
+  },
 })
